@@ -1,0 +1,143 @@
+2026-05-19 18:39:36.341 | INFO     | __main__:main:15 - Starting Synapse Pro core runtime...
+2026-05-19 18:40:45.638 | INFO     | __main__:main:15 - Starting Synapse Pro core runtime...
+2026-05-19 18:40:46.062 | SUCCESS  | __main__:main:33 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 18:40:46.095 | INFO     | market_watcher:watch_whales:85 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 18:40:46.103 | CRITICAL | __main__:main:42 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:40:46.367 | INFO     | __main__:main:46 - Resources cleaned up. Synapse Pro offline.
+2026-05-19 18:41:41.291 | INFO     | __main__:main:15 - Starting Synapse Pro core runtime...
+2026-05-19 18:42:22.995 | INFO     | __main__:main:33 - Starting Synapse Pro core runtime...
+2026-05-19 18:42:23.346 | SUCCESS  | __main__:main:51 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 18:42:23.357 | INFO     | market_watcher:watch_whales:85 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 18:42:23.379 | ERROR    | market_watcher:check_wallet_transactions:77 - Connection pool error checking wallet 3Ngy5n3645Jc2E6uXJrympp8Fnwttddj4ejEqsz6zLsA: Cannot connect to host api.helius.xyz:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:42:23.379 | CRITICAL | __main__:main:60 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:42:23.637 | INFO     | __main__:main:64 - Resources cleaned up. Synapse Pro offline.
+2026-05-19 18:43:31.590 | INFO     | __main__:main:31 - Starting Synapse Pro core runtime...
+2026-05-19 18:43:31.984 | SUCCESS  | __main__:main:48 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 18:43:31.995 | INFO     | market_watcher:watch_whales:85 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 18:43:32.001 | CRITICAL | __main__:main:57 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:43:32.004 | ERROR    | market_watcher:check_wallet_transactions:77 - Connection pool error checking wallet 3Ngy5n3645Jc2E6uXJrympp8Fnwttddj4ejEqsz6zLsA: Cannot connect to host api.helius.xyz:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:43:32.257 | INFO     | __main__:main:61 - Resources cleaned up. Synapse Pro offline.
+2026-05-19 18:44:17.854 | INFO     | __main__:main:16 - Starting Synapse Pro core runtime...
+2026-05-19 18:46:05.879 | INFO     | __main__:main:52 - Starting Synapse Pro core runtime...
+2026-05-19 18:46:06.307 | SUCCESS  | __main__:main:71 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 18:46:06.331 | INFO     | market_watcher:watch_whales:85 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 18:46:06.339 | CRITICAL | __main__:main:80 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:46:06.598 | INFO     | __main__:main:84 - Resources cleaned up. Synapse Pro offline.
+2026-05-19 18:46:51.356 | INFO     | __main__:main:54 - Starting Synapse Pro core runtime...
+2026-05-19 18:49:23.283 | INFO     | __main__:main:34 - Starting Synapse Pro core runtime...
+2026-05-19 18:54:19.651 | INFO     | __main__:main:28 - Starting Synapse Pro core runtime...
+2026-05-19 18:54:20.080 | SUCCESS  | __main__:main:45 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 18:54:20.100 | INFO     | market_watcher:watch_whales:85 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 18:54:20.143 | CRITICAL | __main__:main:57 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:54:20.157 | ERROR    | market_watcher:check_wallet_transactions:77 - Connection pool error checking wallet 3Ngy5n3645Jc2E6uXJrympp8Fnwttddj4ejEqsz6zLsA: Cannot connect to host api.helius.xyz:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:54:20.407 | INFO     | __main__:main:61 - Resources cleaned up. Synapse Pro offline.
+2026-05-19 18:58:18.423 | INFO     | __main__:main:28 - Starting Synapse Pro core runtime...
+2026-05-19 18:58:18.431 | INFO     | database.models:refresh_premium_cache:129 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 18:58:18.880 | SUCCESS  | __main__:main:41 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 18:58:18.892 | INFO     | market_watcher:watch_whales:81 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 18:58:18.895 | INFO     | market_watcher:cache_refresher_loop:98 - Database cache refresher loop active.
+2026-05-19 18:58:18.902 | CRITICAL | __main__:main:52 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 18:58:18.903 | INFO     | __main__:main:55 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 18:58:18.903 | INFO     | market_watcher:watch_whales:90 - Watcher task received cancel signal. Stopping master loop gracefully.
+2026-05-19 18:58:18.903 | INFO     | market_watcher:cache_refresher_loop:104 - Cache refresher task cancelled.
+2026-05-19 18:58:19.155 | INFO     | __main__:main:65 - Resources cleaned up. Synapse Pro offline.
+2026-05-19 19:03:34.743 | INFO     | __main__:main:23 - Starting Synapse Pro core runtime...
+2026-05-19 19:03:34.750 | INFO     | database.models:refresh_premium_cache:129 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:03:34.750 | INFO     | __main__:main:28 - Database core connected and initialized successfully.
+2026-05-19 19:05:52.713 | INFO     | __main__:main:34 - Starting Synapse Pro core runtime...
+2026-05-19 19:05:52.719 | INFO     | database.models:refresh_premium_cache:129 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:05:52.720 | INFO     | __main__:main:39 - Database core connected and initialized successfully.
+2026-05-19 19:05:53.101 | SUCCESS  | __main__:main:55 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 19:05:53.114 | INFO     | market_watcher:watch_whales:81 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 19:05:53.117 | INFO     | market_watcher:cache_refresher_loop:98 - Database cache refresher loop active.
+2026-05-19 19:05:53.133 | CRITICAL | __main__:main:68 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 19:05:53.134 | INFO     | __main__:main:71 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 19:05:53.134 | INFO     | market_watcher:watch_whales:90 - Watcher task received cancel signal. Stopping master loop gracefully.
+2026-05-19 19:05:53.134 | INFO     | market_watcher:cache_refresher_loop:104 - Cache refresher task cancelled.
+2026-05-19 19:09:57.386 | INFO     | __main__:main:34 - Starting Synapse Pro core runtime...
+2026-05-19 19:09:57.393 | INFO     | database.models:refresh_premium_cache:133 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:09:57.803 | SUCCESS  | __main__:main:50 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 19:09:57.814 | INFO     | market_watcher:watch_whales:81 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 19:09:57.817 | INFO     | market_watcher:cache_refresher_loop:98 - Database cache refresher loop active.
+2026-05-19 19:09:57.820 | CRITICAL | __main__:main:60 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 19:09:57.820 | INFO     | __main__:main:62 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 19:09:57.821 | INFO     | market_watcher:watch_whales:90 - Watcher task received cancel signal. Stopping master loop gracefully.
+2026-05-19 19:09:57.821 | INFO     | market_watcher:cache_refresher_loop:104 - Cache refresher task cancelled.
+2026-05-19 19:10:21.596 | INFO     | __main__:main:34 - Starting Synapse Pro core runtime...
+2026-05-19 19:10:21.603 | INFO     | database.models:refresh_premium_cache:133 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:10:22.071 | SUCCESS  | __main__:main:50 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 19:10:22.083 | INFO     | market_watcher:watch_whales:81 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 19:10:22.088 | INFO     | market_watcher:cache_refresher_loop:98 - Database cache refresher loop active.
+2026-05-19 19:10:22.094 | CRITICAL | __main__:main:60 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 19:10:22.094 | INFO     | __main__:main:62 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 19:10:22.094 | INFO     | market_watcher:watch_whales:90 - Watcher task received cancel signal. Stopping master loop gracefully.
+2026-05-19 19:10:22.094 | INFO     | market_watcher:cache_refresher_loop:104 - Cache refresher task cancelled.
+2026-05-19 19:12:24.600 | INFO     | __main__:main:34 - Starting Synapse Pro core runtime...
+2026-05-19 19:12:24.606 | INFO     | database.models:refresh_premium_cache:133 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:12:24.979 | SUCCESS  | __main__:main:50 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 19:12:24.989 | INFO     | market_watcher:watch_whales:81 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 19:12:24.991 | INFO     | market_watcher:cache_refresher_loop:98 - Database cache refresher loop active.
+2026-05-19 19:12:24.997 | CRITICAL | __main__:main:60 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 19:12:24.997 | INFO     | __main__:main:62 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 19:12:24.997 | INFO     | market_watcher:watch_whales:90 - Watcher task received cancel signal. Stopping master loop gracefully.
+2026-05-19 19:12:24.997 | INFO     | market_watcher:cache_refresher_loop:104 - Cache refresher task cancelled.
+2026-05-19 19:12:25.253 | INFO     | __main__:main:80 - Resources cleaned up safely. Synapse Pro offline.
+2026-05-19 19:14:59.993 | INFO     | __main__:main:35 - Starting Synapse Pro core runtime...
+2026-05-19 19:14:59.999 | INFO     | database.models:refresh_premium_cache:133 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:15:50.530 | INFO     | __main__:main:35 - Starting Synapse Pro core runtime...
+2026-05-19 19:15:50.536 | INFO     | database.models:refresh_premium_cache:133 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:16:40.145 | INFO     | __main__:main:35 - Starting Synapse Pro core runtime...
+2026-05-19 19:16:40.151 | INFO     | database.models:refresh_premium_cache:133 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:16:40.518 | SUCCESS  | __main__:main:57 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 19:16:40.529 | INFO     | market_watcher:watch_whales:81 - Solana whales monitoring engine active (Shared session mode)
+2026-05-19 19:16:40.531 | INFO     | market_watcher:cache_refresher_loop:98 - Database cache refresher loop active.
+2026-05-19 19:16:40.539 | ERROR    | market_watcher:check_wallet_transactions:75 - Network error checking wallet 3Ngy5n3645Jc2E6uXJrympp8Fnwttddj4ejEqsz6zLsA: Cannot connect to host api.helius.xyz:443 ssl:default [Could not contact DNS servers]
+2026-05-19 19:16:40.547 | CRITICAL | __main__:main:67 - Engine crashed during polling loop: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 19:16:40.547 | INFO     | __main__:main:69 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 19:16:40.547 | INFO     | market_watcher:watch_whales:90 - Watcher task received cancel signal. Stopping master loop gracefully.
+2026-05-19 19:16:40.547 | INFO     | market_watcher:cache_refresher_loop:104 - Cache refresher task cancelled.
+2026-05-19 19:16:40.811 | INFO     | __main__:main:83 - Resources cleaned up safely. Synapse Pro offline.
+2026-05-19 19:18:47.015 | INFO     | __main__:main:45 - Starting Synapse Pro core runtime...
+2026-05-19 19:18:47.019 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 19:18:47.436 | SUCCESS  | __main__:main:61 - --- SYNAPSE PRO: PRODUCTION CORE ENGINE READY ---
+2026-05-19 19:18:47.436 | CRITICAL | __main__:main:71 - Engine crashed during polling loop: 'CustomSession' object has no attribute 'client'
+2026-05-19 19:18:47.436 | INFO     | __main__:main:73 - Initiating graceful shutdown. Cancelling background tasks...
+2026-05-19 19:18:47.438 | INFO     | __main__:main:87 - Resources cleaned up safely. Synapse Pro offline.
+2026-05-19 20:22:46.052 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:22:46.439 | INFO     | __main__:main:23 - --- SYNAPSE PRO: ENGINE STARTING ---
+2026-05-19 20:22:46.466 | INFO     | __main__:main:31 - --- SHUTDOWN ---
+2026-05-19 20:26:59.458 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:26:59.710 | INFO     | __main__:main:23 - --- SYNAPSE PRO: ENGINE STARTING ---
+2026-05-19 20:26:59.740 | INFO     | __main__:main:31 - --- SHUTDOWN ---
+2026-05-19 20:30:43.861 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:30:44.210 | INFO     | __main__:main:23 - --- SYNAPSE PRO: ENGINE STARTING ---
+2026-05-19 20:30:44.237 | INFO     | __main__:main:31 - --- SHUTDOWN ---
+2026-05-19 20:31:12.345 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:31:12.710 | INFO     | __main__:main:23 - --- SYNAPSE PRO: ENGINE STARTING ---
+2026-05-19 20:31:12.741 | INFO     | __main__:main:31 - --- SHUTDOWN ---
+2026-05-19 20:37:02.862 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:37:36.218 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:37:36.629 | INFO     | __main__:main:25 - --- SYNAPSE PRO: ENGINE STARTING ---
+2026-05-19 20:37:36.652 | ERROR    | __main__:main:31 - Polling error: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 20:37:36.654 | INFO     | __main__:main:36 - --- SHUTDOWN ---
+2026-05-19 20:45:44.405 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:50:26.047 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 20:50:26.464 | INFO     | __main__:main:23 - --- SYNAPSE PRO: CLEAN ENGINE START ---
+2026-05-19 20:50:26.494 | ERROR    | __main__:main:28 - FATAL: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 20:50:26.496 | INFO     | __main__:main:33 - --- SHUTDOWN ---
+2026-05-19 21:23:45.141 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 21:23:45.509 | INFO     | __main__:main:23 - --- SYNAPSE PRO: CLEAN ENGINE START ---
+2026-05-19 21:23:45.555 | ERROR    | __main__:main:28 - FATAL: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 21:23:45.557 | INFO     | __main__:main:33 - --- SHUTDOWN ---
+2026-05-19 21:35:04.901 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 21:35:05.288 | INFO     | __main__:main:23 - --- SYNAPSE PRO: CLEAN ENGINE START ---
+2026-05-19 21:35:05.314 | ERROR    | __main__:main:28 - FATAL: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 21:35:05.316 | INFO     | __main__:main:33 - --- SHUTDOWN ---
+2026-05-19 22:14:20.710 | INFO     | database.models:refresh_premium_cache:108 - 🔄 Database cache refreshed. Active premium users: 0
+2026-05-19 22:14:21.061 | INFO     | __main__:main:23 - --- SYNAPSE PRO: CLEAN ENGINE START ---
+2026-05-19 22:14:21.092 | ERROR    | __main__:main:28 - FATAL: HTTP Client says - ClientConnectorDNSError: Cannot connect to host api.telegram.org:443 ssl:default [Could not contact DNS servers]
+2026-05-19 22:14:21.093 | INFO     | __main__:main:33 - --- SHUTDOWN ---
+2026-05-19 22:17:15.090 | INFO     | __main__:main:24 - --- SYNAPSE PRO: FORCED PROXY START ---
+2026-05-19 22:17:17.121 | ERROR    | __main__:main:29 - CRITICAL: [Errno 22] Couldn't connect to proxy 127.0.0.1:1080 [Удаленный компьютер отклонил это сетевое подключение]
+2026-05-19 22:17:17.386 | INFO     | __main__:main:32 - --- SHUTDOWN ---
+2026-05-19 22:34:19.294 | INFO     | __main__:main:25 - --- SYNAPSE PRO: FORCED PROXY START ---
